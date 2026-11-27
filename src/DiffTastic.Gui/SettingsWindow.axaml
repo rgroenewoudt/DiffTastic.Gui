@@ -62,12 +62,12 @@
 
                 <TextBlock Grid.Row="1" Classes="label" Text="{l:Tr ClaudeModel}" />
                 <TextBox Grid.Row="1" Grid.Column="1" Name="ClaudeModelBox" Text="{Binding ClaudeModel}"
-                         Watermark="{x:Static ai:ClaudeProvider.DefaultModel}" />
+                         PlaceholderText="{x:Static ai:ClaudeProvider.DefaultModel}" />
                 <TextBlock Grid.Row="2" Grid.Column="1" Classes="hint" Text="{Binding ClaudeStatus}" />
 
                 <TextBlock Grid.Row="3" Classes="label" Text="{l:Tr CodexModel}" />
                 <TextBox Grid.Row="3" Grid.Column="1" Name="CodexModelBox" Text="{Binding CodexModel}"
-                         Watermark="{x:Static ai:CodexProvider.DefaultModel}" />
+                         PlaceholderText="{x:Static ai:CodexProvider.DefaultModel}" />
                 <TextBlock Grid.Row="4" Grid.Column="1" Classes="hint" Text="{Binding CodexStatus}" />
             </Grid>
 

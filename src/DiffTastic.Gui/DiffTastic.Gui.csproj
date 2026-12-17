@@ -15,7 +15,6 @@
     <PackageReference Include="Avalonia" />
     <PackageReference Include="Avalonia.AvaloniaEdit" />
     <PackageReference Include="Avalonia.Desktop" />
-    <PackageReference Include="Avalonia.Fonts.Inter" />
     <PackageReference Include="Avalonia.Themes.Fluent2" />
     <PackageReference Include="AvaloniaEdit.TextMate" />
     <PackageReference Include="AvaloniaUI.DiagnosticsSupport">
